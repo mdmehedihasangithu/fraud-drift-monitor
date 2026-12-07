@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "fraud-drift-monitor: drift and false-alarm monitoring for fraud models"
+type: software
+license: Apache-2.0
+version: "0.0.1"
+abstract: "Detects when transaction patterns shift enough that a fraud model is no longer reliable, and tracks the false-alarm rate investigators experience."
+authors:
+  - family-names: "Hasan"
+    given-names: "Md Mehedi"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   <- add your ORCID iD
+repository-code: "https://github.com/mdmehedihasangithu/fraud-drift-monitor"
+# doi: "10.5281/zenodo.XXXXXXX"   <- add after the first Zenodo release
+# date-released: "2027-MM-DD"     <- set at each release
+keywords:
+  - "concept drift"
+  - "model monitoring"
+  - "fraud detection"
+  - "population stability index"
+references:
+  - type: article
+    title: "Advanced computing-enabled secure financial information systems for real-time fraud detection in US digital payments: A quantitative analysis"
+    authors:
+      - family-names: "Hasan"
+        given-names: "Md Mehedi"
+      - family-names: "Fardous"
+        given-names: "M."
+    journal: "American Journal of Advanced Technology and Engineering Solutions"
+    year: 2022
+    volume: "2"
+    issue: "02"
+    start: "97"
+    end: "133"

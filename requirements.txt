@@ -1,0 +1,9 @@
+# Pinned versions used for development and CI.
+# Regenerate with: pip freeze > requirements.lock (optional, for exact reproduction)
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+river==0.27.0
+jinja2==3.1.6
+matplotlib==3.11.2
