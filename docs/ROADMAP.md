@@ -1,6 +1,6 @@
 # Roadmap to v0.1
 
-Project A, tool A2. Work begins **January 2027**. Every function below
+Project A, tool A2. Work begins **December 2026**. Every function below
 currently raises `NotImplementedError`, and its tests are skipped until you
 implement it; once implemented, the tests run and must pass.
 

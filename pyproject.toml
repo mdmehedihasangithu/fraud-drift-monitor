@@ -8,7 +8,7 @@ version = "0.0.1"
 description = "Detects when transaction patterns shift enough that a fraud model is no longer reliable, and tracks the false-alarm rate investigators experience."
 readme = "README.md"
 license = "Apache-2.0"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 authors = [{ name = "Md Mehedi Hasan" }]
 keywords = ["concept drift", "model monitoring", "fraud detection", "population stability index"]
 dependencies = [
